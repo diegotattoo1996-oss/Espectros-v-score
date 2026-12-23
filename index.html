@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ESPRECTOS V. SCORES</title>
+
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#111111">
+  <link rel="icon" href="icon.png">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #111111;
+      color: white;
+      text-align: center;
+    }
+    .centrado {
+      padding: 50px 20px;
+    }
+    h1 {
+      font-size: 30px;
+      margin-bottom: 10px;
+    }
+    p {
+      color: #cccccc;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="centrado">
+    <h1>ESPRECTOS V. SCORES</h1>
+    <p>Prueba de instalación</p>
+  </div>
+
+  <script>
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', () => {
+        navigator.serviceWorker.register('sw.js')
+          .then(() => console.log('Service Worker registrado'))
+          .catch(error => console.log('Error SW:', error));
+      });
+    }
+  </script>
+
+</body>
+</html>
