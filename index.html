@@ -1,6 +1,9 @@
 <!DOCTYPE html>
 <html lang="en">
-
+<link rel="stylesheet" href="style.css">
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#111111">
+<link rel="icon" href="icon.png">
   <head>
     <meta charset="UTF-8">
     <title>Ok</title>
@@ -521,7 +524,16 @@
 </body>
 </html>
     <script  src="./script.js"></script>
-
+<script src="script.js"></script>
+<script>
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', () => {
+    navigator.serviceWorker.register('sw.js')
+      .then(() => console.log('Service Worker registrado'))
+      .catch(error => console.log('Error SW:', error));
+  });
+}
+</script>
   </body>
   
 </html>
